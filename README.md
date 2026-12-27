@@ -19,7 +19,7 @@ npm run serve
 
 실제 데이터로 만들려면 `GENRANK_API_KEY` 환경 변수를 넣고 `npm run build`를 다시 실행합니다. 키는 만드는 과정에서만 읽고 화면과 저장소에는 남기지 않습니다.
 
-GitHub에서는 저장소 비밀값 `GENRANK_API_KEY`를 넣고 Actions의 `실제 데이터로 만들기`를 실행합니다. 저장소 변수 `DEPLOY`를 `yes`로 두면 GitHub Pages에 배포하고 월요일마다 새로 만듭니다.
+GitHub에서는 저장소 비밀값 `GENRANK_API_KEY`를 넣고 Actions의 `실제 데이터로 만들기`를 실행합니다. 월요일마다 새로 만들어 GitHub Pages에 배포합니다. Settings의 Pages에서 Source를 GitHub Actions로 골라 두어야 합니다.
 
 | 환경 변수 | 쓰는 곳 |
 | --- | --- |

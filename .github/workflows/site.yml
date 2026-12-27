@@ -1,5 +1,5 @@
 # 실제 데이터로 사이트를 만든다.
-# 손으로 실행하면 결과를 내려받을 수 있게 올려 둔다. 저장소 변수 DEPLOY가 yes일 때만 공개 배포하고 월요일마다 새로 만든다.
+# 월요일마다, 그리고 손으로 실행할 때 GitHub Pages에 배포한다. Settings > Pages의 Source가 GitHub Actions여야 한다.
 name: 실제 데이터로 만들기
 on:
   workflow_dispatch:
@@ -10,7 +10,6 @@ permissions:
 concurrency: site
 jobs:
   build:
-    if: github.event_name == 'workflow_dispatch' || vars.DEPLOY == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -32,16 +31,12 @@ jobs:
           restore-keys: genrank-
       - run: npm run build
         env:
-          SITE_URL: ${{ vars.SITE_URL }}
-          REPO_URL: ${{ vars.DEPLOY == 'yes' && format('{0}/{1}', github.server_url, github.repository) || '' }}
-      - uses: actions/upload-artifact@v4
-        with: { name: site, path: dist, retention-days: 14 }
-      - if: vars.DEPLOY == 'yes'
-        uses: actions/upload-pages-artifact@v3
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+      - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:
     needs: build
-    if: vars.DEPLOY == 'yes'
     runs-on: ubuntu-latest
     permissions:
       pages: write
