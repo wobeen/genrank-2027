@@ -40,7 +40,7 @@ function layout(ctx, { path, title, description, og, body, depth = 0, fixed = fa
   const root = '../'.repeat(depth) || './';
   const abs = (p) => (ctx.siteUrl ? `${ctx.siteUrl.replace(/\/$/, '')}/${p}` : `${root}${p}`);
   const banner = fixed ? '' : ctx.sample
-    ? '<p class="notice" role="note"><b>예시 데이터로 그린 화면이에요.</b> 상표, 순위, 답변은 모두 지어낸 값이에요.</p>'
+    ? '<p class="notice" role="note"><b>예시 데이터로 그린 화면이에요.</b> 상표, 추천 횟수, 답변은 모두 지어낸 값이에요.</p>'
     : ctx.stale
       ? `<p class="notice" role="status"><b>이번 주 값을 아직 못 받아 왔어요.</b> ${weekText(ctx.stale.week)} 값을 보여 드려요.</p>`
       : '';
@@ -76,7 +76,7 @@ ${banner}
 ${body}
 </main>
 <footer>
-  <p>AI가 추천한 순서는 품질이나 판매 순위가 아니에요. 순서는 받은 그대로 두고 손 정보만 옆에 적었어요.</p>
+  <p>많이 추천했다고 해서 품질이 좋거나 많이 팔린다는 뜻은 아니에요. 추천한 횟수는 받은 그대로 두고 손 정보만 옆에 적었어요.</p>
   <p><a href="${root}checked.html">손 방향을 확인한 물건</a> <a href="${root}about.html">어떻게 확인하나요</a></p>
   ${ctx.sample ? '' : `<p>출처: <a href="${GENRANK}">GenRank.com</a></p>`}
 </footer>
@@ -90,6 +90,9 @@ export function homePage(ctx, things) {
   const total = things.reduce((s, t) => s + t.allWeeks.total, 0);
   const left = things.reduce((s, t) => s + t.allWeeks.left, 0);
   const weeks = Math.max(0, ...things.map((t) => t.weeks));
+  const most = things.toSorted((a, b) => b.allWeeks.left - a.allWeeks.left)[0];
+  const except = left > 1 && most.allWeeks.left * 2 > left
+    ? `<p>그중 ${most.allWeeks.left}번은 ${most.thing.name}이었어요. 나머지 ${things.length - 1}가지는 ${(total - most.allWeeks.total).toLocaleString('ko')}번 가운데 ${left - most.allWeeks.left}번이에요.</p>` : '';
   const rows = things.map((t) => {
     const v = verdict(t);
     return `<li><a href="t/${t.thing.slug}.html">${drawing(t.thing.slug, { mini: true })}<span class="row-text"><b>${t.thing.name}</b><span>${esc(v.head)}</span></span></a></li>`;
@@ -97,7 +100,7 @@ export function homePage(ctx, things) {
   return layout(ctx, {
     path: '', og: 'home',
     title: '그거, 왼손도 돼요? 왼손잡이가 사기 전에 확인하는 곳',
-    description: 'AI가 추천한 마우스, 주방칼, 통기타, 드라이버를 왼손으로 쓸 수 있는지 순위 옆에 적어 드려요.',
+    description: 'AI가 추천한 마우스, 주방칼, 통기타, 드라이버를 왼손으로 쓸 수 있는지 하나씩 적어 드려요.',
     body: `
 <section class="hero">
   <h1>그거,<br>왼손도<br>돼요?</h1>
@@ -116,6 +119,7 @@ export function homePage(ctx, things) {
   <h2 id="found-title">AI가 왼손을 먼저 말한 적은</h2>
   <p class="tally"><b>${total.toLocaleString('ko')}</b>번 답하는 동안 <b class="hot">${left.toLocaleString('ko')}</b>번</p>
   <p>${weeks}주 동안 물건 ${things.length}가지를 추천한 답을 모두 읽고 셌어요. 왼손잡이는 묻기 전까지 듣기 어려운 이야기예요.</p>
+  ${except}
   ${ctx.sample ? '<p class="source">예시 데이터로 센 숫자예요.</p>' : `<p class="source">출처: <a href="${GENRANK}">GenRank.com</a>, ${weekText(things[0]?.week)}까지</p>`}
 </section>
 <section class="try" aria-labelledby="try-title">
@@ -126,10 +130,9 @@ export function homePage(ctx, things) {
   });
 }
 
-function rankRow(ctx, thing, e, basis) {
-  const place = basis === 'rank' ? `${e.place}위` : `${e.place}`;
+function rankRow(ctx, thing, e) {
   return `<li class="${HAND_CLASS[e.hand]}">
-    <span class="place">${place}</span>
+    <span class="place">${e.mentions}편</span>
     <span class="what"><a href="../${entityPath(thing, e)}">${esc(e.name)}</a><span class="state">${esc(handLabel(thing, e.hand))}</span></span>
   </li>`;
 }
@@ -137,11 +140,11 @@ function rankRow(ctx, thing, e, basis) {
 export function thingPage(ctx, t) {
   const { thing } = t;
   const v = verdict(t);
-  const target = t.first ?? t.list.find((e) => e.hand !== 'other');
+  const target = t.first ?? t.list[0];
   const ask = askLine(thing, target);
   const quotes = t.quotes.length
-    ? `<ul class="quotes">${t.quotes.map((q) => `<li><q>${esc(q.text)}</q><cite>${esc(q.model)}</cite></li>`).join('')}</ul>`
-    : '<p class="none">이번 주에는 왼손을 말한 답이 하나도 없어요.</p>';
+    ? `<ul class="quotes">${t.quotes.map((q) => `<li><q>${esc(q.text)}</q><cite>${esc(q.model)}, ${weekText(q.week)}</cite></li>`).join('')}</ul>`
+    : '<p class="none">왼손을 말한 답이 하나도 없어요.</p>';
   const smear = thing.slug === 'pen' ? `
 <section id="smear" class="smear" aria-labelledby="smear-title">
   <h2 id="smear-title">한 줄 써 보세요</h2>
@@ -167,12 +170,12 @@ export function thingPage(ctx, t) {
 </section>
 <section class="sheet" aria-labelledby="r-title">
   <h2 id="r-title">AI에게 “${esc(thing.questionText)}”라고 물으면</h2>
-  ${t.list.length ? `<ol class="ranks">${t.list.map((e) => rankRow(ctx, thing, e, t.basis)).join('')}</ol>` : '<p class="none">이번 주 추천을 아직 받지 못했어요.</p>'}
-  ${t.basis === 'mentions' && t.list.length ? '<p class="source">이번 주 순위가 없어 4주 동안 많이 나온 순서로 적었어요.</p>' : ''}
+  ${t.list.length ? `<ol class="ranks">${t.list.map((e) => rankRow(ctx, thing, e)).join('')}</ol>` : '<p class="none">이번 주 추천을 아직 받지 못했어요.</p>'}
+  ${t.list.length ? `<p class="source">최근 ${t.weeks}주 동안 AI가 답한 ${t.answers}편 가운데 몇 편에 나왔는지 세어 많은 순서로 적었어요.${t.skipped.length ? ` 함께 나온 ${thing.others} ${t.skipped.length}개는 뺐어요.` : ''}</p>` : ''}
   ${source(ctx, t.week, thing.question)}
 </section>
 <section class="sheet" aria-labelledby="q-title">
-  <h2 id="q-title">답 ${t.thisWeek.total}편 가운데 ${t.thisWeek.left}편이 왼손을 말했어요</h2>
+  <h2 id="q-title">최근 답 ${t.allWeeks.total}편 가운데 ${t.allWeeks.left}편이 왼손을 말했어요</h2>
   ${quotes}
   ${source(ctx, t.week, thing.question)}
 </section>
@@ -207,7 +210,7 @@ export function entityPage(ctx, t, e) {
   ${e.fact?.source ? `<p class="source">확인한 곳: <a href="${esc(e.fact.source)}">${esc(e.fact.sourceName)}</a>, ${esc(e.fact.checked)}</p>` : ''}
   ${!e.fact && report ? `<p><a class="go" href="${esc(report)}">아는 것을 알려 주기</a></p>` : ''}
 </section>
-<section class="sheet"><h2>${t.basis === 'rank' ? `“${esc(thing.questionText)}” 답에서 ${e.place}위` : `“${esc(thing.questionText)}” 답에 나왔어요`}</h2>
+<section class="sheet"><h2>“${esc(thing.questionText)}” 답 ${t.answers}편 가운데 ${e.mentions}편에 나왔어요</h2>
   ${ctx.sample ? source(ctx) : `<p class="source">출처: <a href="${entityUrl(e.slug)}">GenRank.com</a>, ${weekText(t.week)} 측정</p>`}
 </section>
 <section class="next"><h2>가게에 이렇게 물어보세요</h2>
@@ -224,7 +227,7 @@ export function checkedPage(ctx, facts) {
     path: 'checked.html', og: 'home', fixed: true,
     title: '손 방향을 확인한 물건 | 그거, 왼손도 돼요?',
     description: '제품 설명과 후기를 읽고 왼손으로 쓸 수 있는지 적은 목록이에요.',
-    body: `<section class="thing-head small"><h1>손 방향을 확인한 물건</h1><p>실제 물건의 제품 설명과 후기를 읽고 적었어요. AI 추천 순위와는 상관없는 목록이에요. 파는 모델은 바뀔 수 있으니 사기 전에 가게에 확인하세요.</p></section>
+    body: `<section class="thing-head small"><h1>손 방향을 확인한 물건</h1><p>실제 물건의 제품 설명과 후기를 읽고 적었어요. AI가 추천했는지와 상관없는 목록이에요. 파는 모델은 바뀔 수 있으니 사기 전에 가게에 확인하세요.</p></section>
 ${groups.map(({ thing, items }) => `<section class="sheet"><h2>${thing.name}</h2><ul class="facts">${items.map((f) => `<li class="${HAND_CLASS[f.hand]}"><b>${esc(f.names[0])}</b><span class="state">${esc(handLabel(thing, f.hand))}</span><p>${esc(f.note)}</p><p class="source"><a href="${esc(f.source)}">${esc(f.sourceName)}</a>, ${esc(f.checked)} 확인</p></li>`).join('')}</ul></section>`).join('\n')}`,
   });
 }
@@ -233,10 +236,10 @@ export function aboutPage(ctx) {
   return layout(ctx, {
     path: 'about.html', og: 'home', fixed: true,
     title: '어떻게 확인하나요 | 그거, 왼손도 돼요?',
-    description: '순위와 답변은 GenRank.com에서, 손 방향은 제품 설명과 후기에서 확인해요.',
+    description: '추천 횟수와 답변은 GenRank.com에서, 손 방향은 제품 설명과 후기에서 확인해요.',
     body: `<section class="thing-head small"><h1>어떻게 확인하나요</h1></section>
 <section class="sheet prose">
-  <h2>순위와 답변</h2><p>GenRank.com은 매주 AI 서비스 6곳에 같은 질문을 해요. 그 답과 순위를 일주일에 한 번 받아 와서 그대로 적어요.</p>
+  <h2>추천 횟수와 답변</h2><p>GenRank.com은 매주 AI 서비스 6곳에 같은 질문을 해요. 최근 4주 답을 받아 와서 물건마다 몇 편에 나왔는지 적어요. 편수가 같으면 답 안에서 앞에 나온 것을 먼저 적어요.</p>
   <h2>왼손을 말한 답</h2><p>답변 전문에서 왼손잡이, 왼손용, 좌타, 레프티 같은 말을 찾아 세요. “왼손으로 줄을 누른다”처럼 쓰는 방법을 설명한 문장은 세지 않아요.</p>
   <h2>손 방향</h2><p>만든 곳의 제품 설명을 먼저 읽고, 없으면 파는 곳의 설명과 써 본 사람의 후기를 읽어요. 물건마다 읽은 곳을 적고, 못 찾으면 확인 전이라고 적어요.</p>
   <h2>왼손잡이는 얼마나 되나요</h2><p>한국인 1,933명을 조사한 2004년 논문에서 왼손잡이는 5.6%, 양손잡이는 7.6%였어요. 이 둘을 더한 256명 가운데 61.3%가 오른손잡이에 맞춘 물건을 쓰다 다친 적이 있다고 답했어요.</p>

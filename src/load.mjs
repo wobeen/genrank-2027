@@ -58,15 +58,11 @@ export async function loadLive({ client, things, cacheDir, weeksBack = 4, log = 
         }
         if (got) results.push(got);
       }
-      const history = await client.history(t.question, 1).catch((err) => {
-        if (err.code === 'NOT_FOUND' || err.code === 'WEEK_NOT_MEASURED') return null;
-        throw err;
-      });
-      data[t.slug] = { results, history };
+      data[t.slug] = { results };
     } catch (err) {
       failed = true;
       log(`${t.name}: ${err.code ?? ''} ${err.message}`);
-      data[t.slug] = previous?.data[t.slug] ?? { results: [], history: null };
+      data[t.slug] = previous?.data[t.slug] ?? { results: [] };
     }
   }
   if (!failed) await writeFile(latestFile, JSON.stringify({ week, data }));

@@ -917,15 +917,15 @@
     "cells": [
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 2,
+      "mentions": 2,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-1"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -933,7 +933,7 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
@@ -941,15 +941,15 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 2,
+      "mentions": 2,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-1"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -957,7 +957,7 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
@@ -965,7 +965,7 @@
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -973,23 +973,23 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 2,
+      "mentions": 2,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-2"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-2"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -997,23 +997,23 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 2,
+      "mentions": 2,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-2"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-2"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1021,23 +1021,23 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-knife-3"
-     },
-     {
-      "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-3"
      },
      {
+      "model_id": "sample/ai-3",
+      "trials": 2,
+      "mentions": 2,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1045,39 +1045,39 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-knife-3"
-     },
-     {
-      "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-3"
      },
      {
+      "model_id": "sample/ai-6",
+      "trials": 2,
+      "mentions": 2,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
       "entity_id": "sample-knife-4"
      },
      {
-      "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-knife-4"
-     },
-     {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1085,15 +1085,15 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-4"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1101,7 +1101,7 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1109,7 +1109,7 @@
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1117,7 +1117,7 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1125,15 +1125,15 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-5"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1141,7 +1141,7 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1149,15 +1149,15 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-5"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1165,15 +1165,15 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-6"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1181,7 +1181,7 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1189,15 +1189,15 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-6"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1205,23 +1205,23 @@
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
       "entity_id": "sample-knife-7"
      },
      {
-      "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-knife-7"
-     },
-     {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 4,
       "cited": null,
@@ -1229,15 +1229,15 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-7"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1245,7 +1245,7 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 4,
       "cited": null,
@@ -1564,15 +1564,15 @@
     "cells": [
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 3,
+      "mentions": 3,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-1"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
@@ -1580,23 +1580,23 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-knife-1"
-     },
-     {
-      "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-1"
      },
      {
+      "model_id": "sample/ai-4",
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
@@ -1604,15 +1604,15 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-1"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1620,23 +1620,23 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 1,
-      "mean_rank": 2,
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1.3333333333333333,
       "cited": null,
       "entity_id": "sample-knife-2"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-2"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1644,79 +1644,79 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 1,
-      "mean_rank": 2,
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1.3333333333333333,
       "cited": null,
       "entity_id": "sample-knife-2"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-knife-2"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-3"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-3"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 1,
-      "mean_rank": 1,
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1.6666666666666667,
       "cited": null,
       "entity_id": "sample-knife-3"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-3"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-3"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 1,
-      "mean_rank": 1,
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1.6666666666666667,
       "cited": null,
       "entity_id": "sample-knife-3"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-4"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1724,23 +1724,23 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-4"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-4"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1748,15 +1748,15 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-4"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1764,23 +1764,23 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-5"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-5"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1788,39 +1788,39 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-knife-5"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-5"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-6"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-6"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1828,23 +1828,23 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-6"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-6"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1852,15 +1852,15 @@
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-7"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 4,
       "cited": null,
@@ -1868,23 +1868,23 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 4,
       "cited": null,
       "entity_id": "sample-knife-7"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-knife-7"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 4,
       "cited": null,
@@ -1892,9 +1892,9 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 4,
       "cited": null,
       "entity_id": "sample-knife-7"
      }
@@ -1941,102 +1941,5 @@
     "sample": true
    }
   }
- ],
- "history": {
-  "meta": {
-   "sample": true
-  },
-  "question": {
-   "slug": "home-cookware-best-kitchen-knife",
-   "status": "active"
-  },
-  "entities": [
-   {
-    "id": "sample-knife-1",
-    "slug": "sample-knife-a",
-    "name": "예시 주방칼 A"
-   },
-   {
-    "id": "sample-knife-2",
-    "slug": "sample-knife-b",
-    "name": "예시 주방칼 B"
-   },
-   {
-    "id": "sample-knife-3",
-    "slug": "sample-knife-c",
-    "name": "예시 주방칼 C"
-   },
-   {
-    "id": "sample-knife-4",
-    "slug": "sample-knife-d",
-    "name": "예시 주방칼 D"
-   },
-   {
-    "id": "sample-knife-5",
-    "slug": "sample-knife-e",
-    "name": "예시 주방칼 E"
-   },
-   {
-    "id": "sample-knife-6",
-    "slug": "sample-knife-f",
-    "name": "예시 주방칼 F"
-   },
-   {
-    "id": "sample-knife-7",
-    "slug": "sample-knife-g",
-    "name": "예시 주방칼 G"
-   }
-  ],
-  "points": [
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-knife-1",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 1
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-knife-2",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 2
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-knife-3",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 3
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-knife-4",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 4
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-knife-5",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 5
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-knife-6",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 6
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-knife-7",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 7
-   }
-  ]
- }
+ ]
 }

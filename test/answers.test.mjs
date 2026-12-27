@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildThing, countLeft, findFact, leftQuote, mentionsLeft, rankEntities, verdict } from '../src/answers.mjs';
+import { buildThing, countLeft, countMentions, findFact, leftQuote, mentionsLeft, verdict } from '../src/answers.mjs';
 import { thingBySlug } from '../src/things.mjs';
 
 test('왼손잡이를 위한 말만 세고 쓰는 방법 설명은 세지 않는다', () => {
@@ -21,21 +21,15 @@ test('빈 답과 실패한 답은 전체 수에 넣지 않는다', () => {
 });
 
 const E = (n) => ({ id: `e${n}`, slug: `s-${n}`, name: `물건 ${n}` });
-const result = (over = {}) => ({ week_start: '2026-12-27', entities: [E(1), E(2), E(3)], responses: [], models: [], cells_4w: { cells: [] }, ...over });
-const history = (points) => ({ entities: [E(1), E(2), E(3)], points });
-const P = (n, rank, over = {}) => ({ week_start: '2026-12-27', entity_id: `e${n}`, model_id: null, mentioned: true, rank, ...over });
+const cell = (n, mentions, mean_rank = 1, model_id = 'm') => ({ entity_id: `e${n}`, model_id, trials: 4, mentions, mean_rank });
+const result = (cells = [], n = 3) => ({ week_start: '2026-12-27', entities: Array.from({ length: n }, (_, i) => E(i + 1)), responses: [], models: [], cells_4w: { cells } });
 
-test('순위는 이번 주, 전체 AI 기준 값만 쓰고 고치지 않는다', () => {
-  const got = rankEntities(result(), history([P(2, 1), P(1, 4), P(3, 1, { week_start: '2026-12-20' }), P(3, 2, { model_id: 'm' })]));
-  assert.equal(got.basis, 'rank');
-  assert.deepEqual(got.items.map((e) => [e.id, e.rank]), [['e2', 1], ['e1', 4]]);
-});
-
-test('순위가 없으면 언급이 많은 순서로 두고 순위라고 하지 않는다', () => {
-  const cells = [{ entity_id: 'e1', mentions: 1 }, { entity_id: 'e3', mentions: 3 }, { entity_id: 'e1', mentions: 1 }, { entity_id: 'e2', mentions: 0 }];
-  const got = rankEntities(result({ cells_4w: { cells } }), null);
-  assert.equal(got.basis, 'mentions');
-  assert.deepEqual(got.items.map((e) => [e.id, e.rank]), [['e3', null], ['e1', null]]);
+test('AI마다 센 언급을 더하고, 같으면 답에서 앞에 나온 것을 먼저 둔다', () => {
+  const got = countMentions(result([cell(1, 1, 5), cell(1, 1, 3, 'n'), cell(3, 3), cell(2, 2, 2), cell(9, 4)]));
+  assert.equal(got.answers, 8, 'AI 2곳이 4번씩 답했다');
+  assert.deepEqual(got.items.map((e) => [e.id, e.mentions]), [['e3', 3], ['e2', 2], ['e1', 2]]);
+  assert.deepEqual(countMentions(result([cell(1, 0, null)])).items, [], '한 번도 안 나온 것은 뺀다');
+  assert.deepEqual(countMentions(null), { answers: 0, items: [] });
 });
 
 test('손 정보는 같은 물건 종류에서 이름이나 slug가 같을 때만 붙인다', () => {
@@ -46,30 +40,36 @@ test('손 정보는 같은 물건 종류에서 이름이나 slug가 같을 때�
 });
 
 const thing = thingBySlug('mouse');
-const make = (hands, points = hands.map((_, i) => P(i + 1, i + 1))) => buildThing({
-  thing, results: [result()], history: history(points),
+const make = (hands, limit) => buildThing({
+  thing, limit, results: [result(hands.map((_, i) => cell(i + 1, 4, i + 1)), hands.length)],
   facts: hands.flatMap((hand, i) => (hand ? [{ thing: 'mouse', names: [`물건 ${i + 1}`], hand }] : [])),
 });
 
 test('판정 문장', () => {
-  assert.equal(verdict(make(['both', 'right', 'right'])).head, '1위를 왼손으로 써도 돼요');
-  assert.equal(verdict(make(['version', 'right'])).head, '1위는 왼손용도 있어요');
-  assert.equal(verdict(make(['right', 'right', 'version'])).head, '왼손용이 있는 첫 번째는 3위예요');
-  assert.equal(verdict(make(['right', 'right', 'both'])).head, '왼손으로 쓸 첫 번째는 3위예요');
-  assert.match(verdict(make(['right', null, 'version'])).body, /확인하지 못했어요/);
-  assert.equal(verdict(make([null, 'both'])).head, '왼손에 맞는다고 확인한 첫 번째는 2위예요');
-  assert.equal(verdict(make(['right', 'right', 'right'])).head, '3개 모두 왼손에 맞지 않아요');
+  const head = (...hands) => verdict(make(hands)).head;
+  assert.equal(head('both', 'right'), '가장 많이 추천한 것은 왼손으로 써도 돼요');
+  assert.equal(head('version', 'right'), '가장 많이 추천한 것은 왼손용도 있어요');
+  assert.equal(head('right', 'right', 'version'), '세 번째로 많이 추천한 것은 왼손용도 있어요');
+  assert.equal(head('right', 'partial'), '두 번째로 많이 추천한 것은 옆 버튼이 불편해요');
+  assert.equal(head('right', 'right', 'right'), '3개 모두 왼손에 맞지 않아요');
+  assert.match(verdict(make(['right', 'both'])).body, /많이 추천한 1개는 왼손으로 쓰기 어려워요/);
+  assert.match(verdict(make([null, 'both'])).body, /많이 추천한 1개는 왼손에 맞지 않거나 확인하지 못했어요/);
   assert.match(verdict(make([null, null, 'right'])).body, /3개 가운데 2개/);
-  assert.equal(verdict(buildThing({ thing, results: [], history: null, facts: [] })).head, '아직 받아 온 추천이 없어요');
+  assert.match(verdict(make(['partial', 'right', 'both'])).body, /버튼까지 맞는 것은 물건 3부터 있어요/);
+  assert.match(verdict(make(['partial'])).body, /이 목록에 없어요/);
+  assert.equal(verdict(buildThing({ thing, results: [], facts: [] })).head, '아직 받아 온 추천이 없어요');
 });
 
-test('질문에 섞인 키보드는 순위를 그대로 두고 판정에서만 뺀다', () => {
-  const t = make(['other', 'right', 'partial']);
-  assert.deepEqual(t.list.map((e) => e.place), [1, 2, 3]);
-  assert.equal(verdict(t).head, '3위는 옆 버튼만 불편해요');
-  assert.match(verdict(t).body, /이 목록에 없어요/);
-  const more = buildThing({ thing, results: [result()], history: history([P(1, 1)]), facts: [{ thing: 'mouse', names: ['물건 1'], hand: 'right' }, { thing: 'mouse', names: ['다른 물건'], hand: 'version' }] });
+test('질문에 섞인 키보드는 목록에서 빼고 뺐다고 적는다', () => {
+  const t = make(['other', 'right', 'other', null, 'both', 'other'], 3);
+  assert.deepEqual(t.list.map((e) => [e.place, e.name]), [[1, '물건 2'], [2, '물건 4'], [3, '물건 5']]);
+  assert.deepEqual(t.skipped, ['물건 1', '물건 3']);
+  const more = buildThing({ thing, results: [result([cell(1, 1)])], facts: [{ thing: 'mouse', names: ['물건 1'], hand: 'right' }, { thing: 'mouse', names: ['다른 물건'], hand: 'version' }] });
   assert.match(verdict(more).body, /이 목록 밖에서는 다른 물건 왼손용을 찾았어요/);
-  assert.match(verdict(make(['partial', 'right', 'both'])).body, /버튼까지 맞는 첫 번째는 물건 3, 3위/);
-  assert.equal(verdict(make(['other', 'version'])).head, '2위는 왼손용도 있어요');
+});
+
+test('왼손을 말한 문장은 최근 주부터 모으고 어느 주인지 적는다', () => {
+  const w = (week_start, response_text) => ({ ...result(), week_start, models: [{ model_id: 'm', name: 'AI' }], responses: [{ model_id: 'm', status: 'ok', response_text }] });
+  const t = buildThing({ thing, facts: [], results: [w('2026-12-20', '- 왼손용도 있습니다.'), w('2026-12-27', '왼손잡이에게 좋습니다.')] });
+  assert.deepEqual(t.quotes.map((q) => [q.week, q.text]), [['2026-12-27', '왼손잡이에게 좋습니다.'], ['2026-12-20', '왼손용도 있습니다.']]);
 });

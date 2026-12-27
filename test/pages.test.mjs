@@ -38,20 +38,19 @@ const live = () => {
   return createClient({ apiKey: 'grk_secret', minGapMs: 0, fetchImpl: async (url) => {
     const week = '2026-12-27';
     const body = url.pathname.endsWith('/runs') ? { runs: [{ week_start: week, status: 'completed', scope: 'national', language: 'ko' }] }
-      : url.pathname.endsWith('/history') ? { entities: E, points: E.map((e, i) => ({ week_start: week, entity_id: e.id, model_id: null, mentioned: true, rank: i + 1 })) }
-        : { week_start: week, entities: E, models: [{ model_id: 'm', name: 'AI 하나' }], responses: [{ model_id: 'm', status: 'ok', response_text: '<script>alert(1)</script> 왼손용도 있습니다.' }], cells_4w: { cells: [] } };
+      : { week_start: week, entities: E, models: [{ model_id: 'm', name: 'AI 하나' }], responses: [{ model_id: 'm', status: 'ok', response_text: '<script>alert(1)</script> 왼손용도 있습니다.' }], cells_4w: { cells: E.map((e, i) => ({ entity_id: e.id, model_id: 'm', trials: 4, mentions: 3 - i, mean_rank: 1 })) } };
     return new Response(JSON.stringify(body));
   } });
 };
 
-test('실제 응답 모양이면 출처, 측정 주, 원래 순위가 나온다', async (t) => {
+test('실제 응답 모양이면 출처, 측정 주, 받은 편수가 나온다', async (t) => {
   const out = await tmp(t); const cacheDir = await tmp(t);
   const { pages } = await build({ env: { SITE_URL: 'https://example.com/app/', REPO_URL: 'https://github.com/a/b' }, out, cacheDir, client: live(), ...quiet });
   const { document } = new JSDOM(pages['t/mouse.html']).window;
   const text = document.body.textContent;
   assert.match(text, /출처: GenRank\.com, 2026년 12월 27일 시작 주 측정/);
-  assert.equal(document.querySelector('.verdict h2').textContent, '왼손용이 있는 첫 번째는 2위예요');
-  assert.deepEqual([...document.querySelectorAll('.ranks .place')].map((e) => e.textContent), ['1위', '2위', '3위']);
+  assert.equal(document.querySelector('.verdict h2').textContent, '두 번째로 많이 추천한 것은 왼손용도 있어요');
+  assert.deepEqual([...document.querySelectorAll('.ranks .place')].map((e) => e.textContent), ['3편', '2편', '1편']);
   assert.ok(document.querySelector('a[href="https://www.genrank.com/ko-kr/q/keyboards-mice-gaming-ko"]'));
   assert.equal(document.querySelector('.notice'), null);
   assert.equal(document.querySelector('meta[name=robots]'), null);

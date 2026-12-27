@@ -1,7 +1,7 @@
 // 이 서비스가 다루는 물건. question은 GenRank.com에 있는 질문의 slug와 문장이다.
 export const THINGS = [
   {
-    slug: 'mouse', name: '마우스', object: '마우스를', question: 'keyboards-mice-gaming-ko',
+    slug: 'mouse', name: '마우스', others: '키보드', object: '마우스를', question: 'keyboards-mice-gaming-ko',
     questionText: '게임용으로 좋은 키보드와 마우스는?',
     why: '옆 버튼이 거의 다 왼쪽 면에 있어요. 오른손은 엄지로 누르지만 왼손은 새끼손가락이 닿아요.',
     points: ['옆 버튼이 왼쪽 면에만 있어요', '오른쪽이 낮게 기울어 왼손은 손목이 꺾여요'],
@@ -25,12 +25,12 @@ export const THINGS = [
     labels: { version: '왼손용이 따로 있어요', both: '양손으로 써요', right: '오른손용만 나와요' },
   },
   {
-    slug: 'driver', name: '골프 드라이버', object: '드라이버를', question: 'sports-golf-best-general-2',
+    slug: 'driver', name: '골프 드라이버', others: '다른 물건', object: '드라이버를', question: 'sports-golf-best-general-2',
     questionText: '비거리 잘 나오는 드라이버 추천해 줘',
     why: '치는 면이 한쪽에만 있어서 왼손으로는 아예 칠 수 없어요. 왼손용이 있어도 고를 수 있는 각도가 적어요.',
     points: ['치는 면이 한쪽뿐이에요', '왼손용은 로프트 각도가 몇 개 빠져요'],
     store: ['왼손용은 어떤 로프트까지 나오는지 물어보세요.', '왼손용 시타채가 매장에 있는지 먼저 확인하세요.'],
-    labels: { version: '왼손용이 따로 있어요', both: '양손으로 써요', right: '오른손용만 나와요' },
+    labels: { version: '왼손용이 따로 있어요', both: '양손으로 써요', right: '오른손용만 나와요', other: '드라이버가 아니에요' },
   },
   {
     slug: 'reel', name: '스피닝 릴', object: '릴을', question: 'sports-fishing-best-general',

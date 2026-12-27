@@ -7,7 +7,7 @@ const WEEKS = ['2026-12-06', '2026-12-13', '2026-12-20'];
 const MODELS = Array.from({ length: 6 }, (_, i) => ({
   model_id: `sample/ai-${i + 1}`, name: `예시 AI ${i + 1}`, provider: 'sample', weight: [0.25, 0.23, 0.19, 0.16, 0.09, 0.08][i], web_search: true, collection: 'api',
 }));
-// 물건마다 1위부터의 손 정보. null은 확인 전.
+// 물건마다 차례대로 붙인 손 정보. null은 확인 전.
 const HANDS = {
   mouse: ['right', 'right', null, 'version', 'right', 'both', null, 'right'],
   knife: ['both', 'right', 'both', null, 'right', 'both', 'version'],
@@ -34,6 +34,7 @@ for (const [ti, thing] of THINGS.entries()) {
   const entities = hands.map((_, i) => ({ id: `sample-${thing.slug}-${i + 1}`, slug: `sample-${thing.slug}-${LETTER[i].toLowerCase()}`, name: `예시 ${thing.name} ${LETTER[i]}` }));
   hands.forEach((hand, i) => { if (hand) facts.push({ thing: thing.slug, names: [entities[i].name], hand, note: NOTES[hand] }); });
 
+  const soFar = [];
   const results = WEEKS.map((week, wi) => {
     const responses = MODELS.map((m, mi) => {
       if ((ti + wi + mi) % 17 === 16) return { model_id: m.model_id, measured_at: `${week}T03:00:00Z`, week_start: week, route: 'batch', search_location: null, response_text: '', entities: [], citations: [], status: 'empty' };
@@ -45,20 +46,18 @@ for (const [ti, thing] of THINGS.entries()) {
         entities: picks.map((e, i) => ({ ...e, rank: i + 1, role: 'answer' })), citations: [], status: 'ok',
       };
     });
+    soFar.push(...responses.filter((r) => r.status === 'ok'));
     const cells = entities.flatMap((e) => MODELS.map((m) => {
-      const hits = responses.filter((r) => r.model_id === m.model_id).flatMap((r) => r.entities).filter((x) => x.id === e.id);
-      return { model_id: m.model_id, trials: 1, mentions: hits.length, mean_rank: hits[0]?.rank ?? null, cited: null, entity_id: e.id };
+      const own = soFar.filter((r) => r.model_id === m.model_id);
+      const hits = own.flatMap((r) => r.entities).filter((x) => x.id === e.id);
+      return { model_id: m.model_id, trials: own.length, mentions: hits.length, mean_rank: hits.length ? hits.reduce((s, x) => s + x.rank, 0) / hits.length : null, cited: null, entity_id: e.id };
     }));
     return {
       question: { id: `sample-q-${thing.slug}`, slug: thing.question, text: thing.questionText, status: 'active', replaced_by: null, region_id: null, intent: 'best', topic: null, categories: [] },
       week_start: week, methodology_version: 'sample', models: MODELS, responses, cells_4w: { from_week: WEEKS[0], to_week: week, cells }, entities, meta: { sample: true },
     };
   });
-  const history = {
-    meta: { sample: true }, question: { slug: thing.question, status: 'active' }, entities,
-    points: entities.map((e, i) => ({ week_start: WEEKS.at(-1), entity_id: e.id, model_id: null, mentioned: true, rank: i + 1 })),
-  };
-  await writeFile(new URL(`${thing.slug}.json`, OUT), `${JSON.stringify({ results, history }, null, 1)}\n`);
+  await writeFile(new URL(`${thing.slug}.json`, OUT), `${JSON.stringify({ results }, null, 1)}\n`);
 }
 await writeFile(new URL('hand-facts.json', OUT), `${JSON.stringify(facts, null, 1)}\n`);
 console.log(`예시 데이터 ${THINGS.length}개를 만들었습니다.`);

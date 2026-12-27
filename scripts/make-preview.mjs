@@ -33,7 +33,7 @@ const faces = await Promise.all([['g', 'Gasoek One', 400], ['p4', 'IBM Plex Sans
 const out = `<!DOCTYPE html>
 <html lang="ko" data-hand="left"><head><meta charset="utf-8">
 <title>그거, 왼손도 돼요?</title>
-<meta name="claude:search" content="AI가 추천한 마우스, 주방칼, 통기타, 드라이버, 릴, 펜을 왼손으로 쓸 수 있는지 보여 주는 웹 서비스의 시제품. 초록 재단판과 눈금자 모양이고, 손을 고르면 화면이 뒤집힌다. 순위와 답변은 예시 데이터다.">
+<meta name="claude:search" content="AI가 추천한 마우스, 주방칼, 통기타, 드라이버, 릴, 펜을 왼손으로 쓸 수 있는지 보여 주는 웹 서비스의 시제품. 초록 재단판과 눈금자 모양이고, 손을 고르면 화면이 뒤집힌다. 추천 횟수와 답변은 예시 데이터다.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>${faces.join('')}
 ${await read('public/style.css')}</style></head><body>

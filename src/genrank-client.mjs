@@ -71,6 +71,5 @@ export function createClient({
     get calls() { return calls; },
     runs: () => get('/runs', { weeks: 4 }),
     results: (slug, week) => get(`/questions/${encodeURIComponent(slug)}/results`, { week }),
-    history: (slug, weeks = 1) => get(`/questions/${encodeURIComponent(slug)}/history`, { weeks }),
   };
 }

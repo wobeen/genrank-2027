@@ -836,15 +836,15 @@
     "cells": [
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 2,
+      "mentions": 2,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-1"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -852,7 +852,7 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
@@ -860,15 +860,15 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 2,
+      "mentions": 2,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-1"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -876,7 +876,7 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
@@ -884,7 +884,7 @@
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -892,23 +892,23 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 2,
+      "mentions": 2,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-2"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-2"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -916,23 +916,23 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 2,
+      "mentions": 2,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-2"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-2"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -940,23 +940,23 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-driver-3"
-     },
-     {
-      "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-3"
      },
      {
+      "model_id": "sample/ai-3",
+      "trials": 2,
+      "mentions": 2,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-driver-3"
+     },
+     {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -964,39 +964,39 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-driver-3"
-     },
-     {
-      "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-3"
      },
      {
+      "model_id": "sample/ai-6",
+      "trials": 2,
+      "mentions": 2,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-driver-3"
+     },
+     {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-driver-4"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
       "entity_id": "sample-driver-4"
      },
      {
-      "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-driver-4"
-     },
-     {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1004,15 +1004,15 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-4"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1020,7 +1020,7 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1028,7 +1028,7 @@
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1036,7 +1036,7 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1044,15 +1044,15 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-5"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1060,7 +1060,7 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1068,15 +1068,15 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-5"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1084,15 +1084,15 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-6"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1100,7 +1100,7 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 2,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1108,15 +1108,15 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 2,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-6"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 2,
       "mentions": 0,
       "mean_rank": null,
       "cited": null,
@@ -1416,15 +1416,15 @@
     "cells": [
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 1,
+      "trials": 3,
+      "mentions": 3,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-1"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
@@ -1432,23 +1432,23 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
-      "cited": null,
-      "entity_id": "sample-driver-1"
-     },
-     {
-      "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-1"
      },
      {
+      "model_id": "sample/ai-4",
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-driver-1"
+     },
+     {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 1,
       "cited": null,
@@ -1456,15 +1456,15 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-1"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1472,23 +1472,23 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 1,
-      "mean_rank": 2,
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1.3333333333333333,
       "cited": null,
       "entity_id": "sample-driver-2"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-2"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1496,79 +1496,79 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 1,
-      "mean_rank": 2,
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1.3333333333333333,
       "cited": null,
       "entity_id": "sample-driver-2"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 1,
       "cited": null,
       "entity_id": "sample-driver-2"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-3"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-3"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 1,
-      "mean_rank": 1,
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1.6666666666666667,
       "cited": null,
       "entity_id": "sample-driver-3"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-3"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-3"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 1,
-      "mean_rank": 1,
+      "trials": 3,
+      "mentions": 3,
+      "mean_rank": 1.6666666666666667,
       "cited": null,
       "entity_id": "sample-driver-3"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-4"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1576,23 +1576,23 @@
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-4"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-4"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1600,15 +1600,15 @@
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-4"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1616,23 +1616,23 @@
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-5"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-5"
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 3,
       "cited": null,
@@ -1640,39 +1640,39 @@
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 2,
       "cited": null,
       "entity_id": "sample-driver-5"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-5"
      },
      {
       "model_id": "sample/ai-1",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-6"
      },
      {
       "model_id": "sample/ai-2",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-6"
      },
      {
       "model_id": "sample/ai-3",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1680,23 +1680,23 @@
      },
      {
       "model_id": "sample/ai-4",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-6"
      },
      {
       "model_id": "sample/ai-5",
-      "trials": 1,
-      "mentions": 0,
-      "mean_rank": null,
+      "trials": 3,
+      "mentions": 1,
+      "mean_rank": 3,
       "cited": null,
       "entity_id": "sample-driver-6"
      },
      {
       "model_id": "sample/ai-6",
-      "trials": 1,
+      "trials": 3,
       "mentions": 1,
       "mean_rank": 2,
       "cited": null,
@@ -1740,90 +1740,5 @@
     "sample": true
    }
   }
- ],
- "history": {
-  "meta": {
-   "sample": true
-  },
-  "question": {
-   "slug": "sports-golf-best-general-2",
-   "status": "active"
-  },
-  "entities": [
-   {
-    "id": "sample-driver-1",
-    "slug": "sample-driver-a",
-    "name": "예시 골프 드라이버 A"
-   },
-   {
-    "id": "sample-driver-2",
-    "slug": "sample-driver-b",
-    "name": "예시 골프 드라이버 B"
-   },
-   {
-    "id": "sample-driver-3",
-    "slug": "sample-driver-c",
-    "name": "예시 골프 드라이버 C"
-   },
-   {
-    "id": "sample-driver-4",
-    "slug": "sample-driver-d",
-    "name": "예시 골프 드라이버 D"
-   },
-   {
-    "id": "sample-driver-5",
-    "slug": "sample-driver-e",
-    "name": "예시 골프 드라이버 E"
-   },
-   {
-    "id": "sample-driver-6",
-    "slug": "sample-driver-f",
-    "name": "예시 골프 드라이버 F"
-   }
-  ],
-  "points": [
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-driver-1",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 1
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-driver-2",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 2
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-driver-3",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 3
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-driver-4",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 4
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-driver-5",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 5
-   },
-   {
-    "week_start": "2026-12-20",
-    "entity_id": "sample-driver-6",
-    "model_id": null,
-    "mentioned": true,
-    "rank": 6
-   }
-  ]
- }
+ ]
 }

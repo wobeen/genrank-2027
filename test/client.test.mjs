@@ -53,7 +53,6 @@ function fakeApi(state) {
     if (state.down) return reply({ error: 'x', code: 'UNAUTHORIZED' }, { status: 401 });
     if (url.pathname.endsWith('/runs')) return reply({ runs: state.weeks.map((w) => ({ week_start: w, status: 'completed', scope: 'national', language: 'ko' })) });
     if (state.break && url.pathname.includes(state.break)) return reply({ error: 'x', code: 'INTERNAL_ERROR' }, { status: 500 });
-    if (url.pathname.endsWith('/history')) return reply({ entities: [], points: [] });
     if (url.searchParams.get('week') === state.missing) return reply({ error: 'x', code: 'WEEK_NOT_MEASURED' }, { status: 404 });
     return reply({ week_start: url.searchParams.get('week'), responses: [], entities: [] });
   } });
@@ -67,7 +66,7 @@ test('저장해 두고, 새 주만 다시 받고, 막히면 지난 값을 쓴다
   const first = await run();
   assert.equal(first.stale, null);
   assert.equal(first.data.mouse.results.length, 1, '측정하지 않은 주는 건너뛴다');
-  assert.equal(state.calls.length, 1 + THINGS.length * 3);
+  assert.equal(state.calls.length, 1 + THINGS.length * 2);
 
   await run();
   assert.equal(state.calls.length, 1, '같은 주면 목록만 확인한다');
