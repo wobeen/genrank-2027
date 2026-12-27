@@ -6,7 +6,9 @@ import { fileURLToPath } from 'node:url';
 import { build } from '../src/build.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const { pages } = await build({ env: {} });
+// REAL_DATA가 있으면 그 파일의 값으로 만든다. 파일 모양은 .cache/latest.json의 data와 같다.
+const real = process.env.REAL_DATA && JSON.parse(await readFile(process.env.REAL_DATA, 'utf8'));
+const { pages } = await build({ env: { SITE_URL: '' }, loaded: real && { data: real, sample: false, stale: null } });
 const read = (p) => readFile(join(ROOT, p), 'utf8');
 const id = (path) => decodeURIComponent(path).replace(/\.html$/, '').replaceAll('/', '-');
 
@@ -33,7 +35,7 @@ const faces = await Promise.all([['g', 'Gasoek One', 400], ['p4', 'IBM Plex Sans
 const out = `<!DOCTYPE html>
 <html lang="ko" data-hand="left"><head><meta charset="utf-8">
 <title>그거, 왼손도 돼요?</title>
-<meta name="claude:search" content="AI가 추천한 마우스, 주방칼, 통기타, 드라이버, 릴, 펜을 왼손으로 쓸 수 있는지 보여 주는 웹 서비스의 시제품. 초록 재단판과 눈금자 모양이고, 손을 고르면 화면이 뒤집힌다. 추천 횟수와 답변은 예시 데이터다.">
+<meta name="claude:search" content="AI가 추천한 마우스, 주방칼, 통기타, 드라이버, 릴, 펜을 왼손으로 쓸 수 있는지 보여 주는 웹 서비스의 시제품. 초록 재단판과 눈금자 모양이고, 손을 고르면 화면이 뒤집힌다. ${real ? '추천 횟수와 답변은 GenRank.com의 값이다.' : '추천 횟수와 답변은 예시 데이터다.'}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>${faces.join('')}
 ${await read('public/style.css')}</style></head><body>

@@ -9,10 +9,10 @@ import { aboutPage, checkedPage, entityPage, entityPath, homePage, thingPage } f
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
-export async function build({ env = process.env, out = join(ROOT, 'dist'), log = console.log, client, cacheDir = join(ROOT, '.cache') } = {}) {
+export async function build({ env = process.env, out = join(ROOT, 'dist'), log = console.log, client, loaded: given, cacheDir = join(ROOT, '.cache') } = {}) {
   const realFacts = JSON.parse(await readFile(join(ROOT, 'data/hand-facts.json'), 'utf8'));
   const live = client || env.GENRANK_API_KEY;
-  const loaded = live
+  const loaded = given ? { facts: realFacts, ...given } : live
     ? { facts: realFacts, ...await loadLive({ client: client ?? createClient({ apiKey: env.GENRANK_API_KEY }), things: THINGS, cacheDir, log }) }
     : await loadSample(join(ROOT, 'data/sample'), THINGS);
 

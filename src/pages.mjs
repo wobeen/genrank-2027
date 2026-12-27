@@ -86,6 +86,17 @@ ${body}
 `;
 }
 
+// 첫 화면 목록에 쓰는 한 줄. 추천한 물건 가운데 몇 개가 되는지 센다.
+function tally(t) {
+  const n = (...hands) => t.list.filter((e) => hands.includes(e.hand)).length;
+  if (!t.list.length) return '아직 받아 온 추천이 없어요';
+  const ok = n('version', 'both', 'switch');
+  const half = n('partial');
+  const open = n('unknown');
+  const main = ok ? `${t.list.length}개 중 ${ok}개는 왼손도 돼요` : half ? `${t.list.length}개 중 ${half}개는 옆 버튼만 불편해요` : `${t.list.length}개 중 왼손 되는 것을 못 찾았어요`;
+  return `${main}${open ? `. 확인 전 ${open}개` : ''}`;
+}
+
 export function homePage(ctx, things) {
   const total = things.reduce((s, t) => s + t.allWeeks.total, 0);
   const left = things.reduce((s, t) => s + t.allWeeks.left, 0);
@@ -94,8 +105,7 @@ export function homePage(ctx, things) {
   const except = left > 1 && most.allWeeks.left * 2 > left
     ? `<p>그중 ${most.allWeeks.left}번은 ${most.thing.name}이었어요. 나머지 ${things.length - 1}가지는 ${(total - most.allWeeks.total).toLocaleString('ko')}번 가운데 ${left - most.allWeeks.left}번이에요.</p>` : '';
   const rows = things.map((t) => {
-    const v = verdict(t);
-    return `<li><a href="t/${t.thing.slug}.html">${drawing(t.thing.slug, { mini: true })}<span class="row-text"><b>${t.thing.name}</b><span>${esc(v.head)}</span></span></a></li>`;
+    return `<li><a href="t/${t.thing.slug}.html">${drawing(t.thing.slug, { mini: true })}<span class="row-text"><b>${t.thing.name}</b><span>${esc(tally(t))}</span></span></a></li>`;
   }).join('\n');
   return layout(ctx, {
     path: '', og: 'home',
@@ -144,7 +154,7 @@ export function thingPage(ctx, t) {
   const ask = askLine(thing, target);
   const quotes = t.quotes.length
     ? `<ul class="quotes">${t.quotes.map((q) => `<li><q>${esc(q.text)}</q><cite>${esc(q.model)}, ${weekText(q.week)}</cite></li>`).join('')}</ul>`
-    : '<p class="none">왼손을 말한 답이 하나도 없어요.</p>';
+    : '<p>사기 전에 직접 물어봐야 알 수 있어요.</p>';
   const smear = thing.slug === 'pen' ? `
 <section id="smear" class="smear" aria-labelledby="smear-title">
   <h2 id="smear-title">한 줄 써 보세요</h2>
@@ -175,7 +185,7 @@ export function thingPage(ctx, t) {
   ${source(ctx, t.week, thing.question)}
 </section>
 <section class="sheet" aria-labelledby="q-title">
-  <h2 id="q-title">최근 답 ${t.allWeeks.total}편 가운데 ${t.allWeeks.left}편이 왼손을 말했어요</h2>
+  <h2 id="q-title">${t.allWeeks.left || !t.allWeeks.total ? `최근 답 ${t.allWeeks.total}편 가운데 ${t.allWeeks.left}편이 왼손을 말했어요` : `최근 답 ${t.allWeeks.total}편 모두 왼손 이야기가 없어요`}</h2>
   ${quotes}
   ${source(ctx, t.week, thing.question)}
 </section>
