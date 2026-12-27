@@ -1,0 +1,250 @@
+[
+ {
+  "thing": "mouse",
+  "names": [
+   "예시 마우스 A"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "mouse",
+  "names": [
+   "예시 마우스 B"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "mouse",
+  "names": [
+   "예시 마우스 D"
+  ],
+  "hand": "version",
+  "note": "왼손용 모델이 따로 나온다고 가정한 예시예요."
+ },
+ {
+  "thing": "mouse",
+  "names": [
+   "예시 마우스 E"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "mouse",
+  "names": [
+   "예시 마우스 F"
+  ],
+  "hand": "both",
+  "note": "어느 손으로 써도 같다고 가정한 예시예요."
+ },
+ {
+  "thing": "mouse",
+  "names": [
+   "예시 마우스 H"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "knife",
+  "names": [
+   "예시 주방칼 A"
+  ],
+  "hand": "both",
+  "note": "어느 손으로 써도 같다고 가정한 예시예요."
+ },
+ {
+  "thing": "knife",
+  "names": [
+   "예시 주방칼 B"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "knife",
+  "names": [
+   "예시 주방칼 C"
+  ],
+  "hand": "both",
+  "note": "어느 손으로 써도 같다고 가정한 예시예요."
+ },
+ {
+  "thing": "knife",
+  "names": [
+   "예시 주방칼 E"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "knife",
+  "names": [
+   "예시 주방칼 F"
+  ],
+  "hand": "both",
+  "note": "어느 손으로 써도 같다고 가정한 예시예요."
+ },
+ {
+  "thing": "knife",
+  "names": [
+   "예시 주방칼 G"
+  ],
+  "hand": "version",
+  "note": "왼손용 모델이 따로 나온다고 가정한 예시예요."
+ },
+ {
+  "thing": "guitar",
+  "names": [
+   "예시 통기타 A"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "guitar",
+  "names": [
+   "예시 통기타 B"
+  ],
+  "hand": "version",
+  "note": "왼손용 모델이 따로 나온다고 가정한 예시예요."
+ },
+ {
+  "thing": "guitar",
+  "names": [
+   "예시 통기타 D"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "guitar",
+  "names": [
+   "예시 통기타 F"
+  ],
+  "hand": "version",
+  "note": "왼손용 모델이 따로 나온다고 가정한 예시예요."
+ },
+ {
+  "thing": "guitar",
+  "names": [
+   "예시 통기타 G"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "driver",
+  "names": [
+   "예시 골프 드라이버 A"
+  ],
+  "hand": "version",
+  "note": "왼손용 모델이 따로 나온다고 가정한 예시예요."
+ },
+ {
+  "thing": "driver",
+  "names": [
+   "예시 골프 드라이버 B"
+  ],
+  "hand": "version",
+  "note": "왼손용 모델이 따로 나온다고 가정한 예시예요."
+ },
+ {
+  "thing": "driver",
+  "names": [
+   "예시 골프 드라이버 C"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "driver",
+  "names": [
+   "예시 골프 드라이버 E"
+  ],
+  "hand": "version",
+  "note": "왼손용 모델이 따로 나온다고 가정한 예시예요."
+ },
+ {
+  "thing": "driver",
+  "names": [
+   "예시 골프 드라이버 F"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "reel",
+  "names": [
+   "예시 스피닝 릴 A"
+  ],
+  "hand": "switch",
+  "note": "손잡이를 반대쪽에 옮겨 달 수 있다고 가정한 예시예요."
+ },
+ {
+  "thing": "reel",
+  "names": [
+   "예시 스피닝 릴 B"
+  ],
+  "hand": "switch",
+  "note": "손잡이를 반대쪽에 옮겨 달 수 있다고 가정한 예시예요."
+ },
+ {
+  "thing": "reel",
+  "names": [
+   "예시 스피닝 릴 D"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "reel",
+  "names": [
+   "예시 스피닝 릴 E"
+  ],
+  "hand": "switch",
+  "note": "손잡이를 반대쪽에 옮겨 달 수 있다고 가정한 예시예요."
+ },
+ {
+  "thing": "pen",
+  "names": [
+   "예시 펜 A"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "pen",
+  "names": [
+   "예시 펜 C"
+  ],
+  "hand": "both",
+  "note": "어느 손으로 써도 같다고 가정한 예시예요."
+ },
+ {
+  "thing": "pen",
+  "names": [
+   "예시 펜 D"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ },
+ {
+  "thing": "pen",
+  "names": [
+   "예시 펜 E"
+  ],
+  "hand": "both",
+  "note": "어느 손으로 써도 같다고 가정한 예시예요."
+ },
+ {
+  "thing": "pen",
+  "names": [
+   "예시 펜 F"
+  ],
+  "hand": "right",
+  "note": "오른손에 맞춰 만들었다고 가정한 예시예요."
+ }
+]

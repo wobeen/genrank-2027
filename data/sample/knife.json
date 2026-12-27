@@ -1,0 +1,2042 @@
+{
+ "results": [
+  {
+   "question": {
+    "id": "sample-q-knife",
+    "slug": "home-cookware-best-kitchen-knife",
+    "text": "잘 드는 주방칼 브랜드 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": null,
+    "categories": []
+   },
+   "week_start": "2026-12-06",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "sample/ai-1",
+     "name": "예시 AI 1",
+     "provider": "sample",
+     "weight": 0.25,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "name": "예시 AI 2",
+     "provider": "sample",
+     "weight": 0.23,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "name": "예시 AI 3",
+     "provider": "sample",
+     "weight": 0.19,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "name": "예시 AI 4",
+     "provider": "sample",
+     "weight": 0.16,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "name": "예시 AI 5",
+     "provider": "sample",
+     "weight": 0.09,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "name": "예시 AI 6",
+     "provider": "sample",
+     "weight": 0.08,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "sample/ai-1",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 D: 가격과 성능이 고릅니다.\n3. 예시 주방칼 G: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-4",
+       "slug": "sample-knife-d",
+       "name": "예시 주방칼 D",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-7",
+       "slug": "sample-knife-g",
+       "name": "예시 주방칼 G",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 B: 가격과 성능이 고릅니다.\n2. 예시 주방칼 C: 가격과 성능이 고릅니다.\n3. 예시 주방칼 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-6",
+       "slug": "sample-knife-f",
+       "name": "예시 주방칼 F",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 B: 가격과 성능이 고릅니다.\n2. 예시 주방칼 C: 가격과 성능이 고릅니다.\n3. 예시 주방칼 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-5",
+       "slug": "sample-knife-e",
+       "name": "예시 주방칼 E",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 D: 가격과 성능이 고릅니다.\n3. 예시 주방칼 G: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-4",
+       "slug": "sample-knife-d",
+       "name": "예시 주방칼 D",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-7",
+       "slug": "sample-knife-g",
+       "name": "예시 주방칼 G",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 B: 가격과 성능이 고릅니다.\n2. 예시 주방칼 C: 가격과 성능이 고릅니다.\n3. 예시 주방칼 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-6",
+       "slug": "sample-knife-f",
+       "name": "예시 주방칼 F",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 B: 가격과 성능이 고릅니다.\n2. 예시 주방칼 C: 가격과 성능이 고릅니다.\n3. 예시 주방칼 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-5",
+       "slug": "sample-knife-e",
+       "name": "예시 주방칼 E",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "cells_4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-06",
+    "cells": [
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     }
+    ]
+   },
+   "entities": [
+    {
+     "id": "sample-knife-1",
+     "slug": "sample-knife-a",
+     "name": "예시 주방칼 A"
+    },
+    {
+     "id": "sample-knife-2",
+     "slug": "sample-knife-b",
+     "name": "예시 주방칼 B"
+    },
+    {
+     "id": "sample-knife-3",
+     "slug": "sample-knife-c",
+     "name": "예시 주방칼 C"
+    },
+    {
+     "id": "sample-knife-4",
+     "slug": "sample-knife-d",
+     "name": "예시 주방칼 D"
+    },
+    {
+     "id": "sample-knife-5",
+     "slug": "sample-knife-e",
+     "name": "예시 주방칼 E"
+    },
+    {
+     "id": "sample-knife-6",
+     "slug": "sample-knife-f",
+     "name": "예시 주방칼 F"
+    },
+    {
+     "id": "sample-knife-7",
+     "slug": "sample-knife-g",
+     "name": "예시 주방칼 G"
+    }
+   ],
+   "meta": {
+    "sample": true
+   }
+  },
+  {
+   "question": {
+    "id": "sample-q-knife",
+    "slug": "home-cookware-best-kitchen-knife",
+    "text": "잘 드는 주방칼 브랜드 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": null,
+    "categories": []
+   },
+   "week_start": "2026-12-13",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "sample/ai-1",
+     "name": "예시 AI 1",
+     "provider": "sample",
+     "weight": 0.25,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "name": "예시 AI 2",
+     "provider": "sample",
+     "weight": 0.23,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "name": "예시 AI 3",
+     "provider": "sample",
+     "weight": 0.19,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "name": "예시 AI 4",
+     "provider": "sample",
+     "weight": 0.16,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "name": "예시 AI 5",
+     "provider": "sample",
+     "weight": 0.09,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "name": "예시 AI 6",
+     "provider": "sample",
+     "weight": 0.08,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "sample/ai-1",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 C: 가격과 성능이 고릅니다.\n3. 예시 주방칼 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-6",
+       "slug": "sample-knife-f",
+       "name": "예시 주방칼 F",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 B: 가격과 성능이 고릅니다.\n2. 예시 주방칼 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-5",
+       "slug": "sample-knife-e",
+       "name": "예시 주방칼 E",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 C: 가격과 성능이 고릅니다.\n3. 예시 주방칼 D: 가격과 성능이 고릅니다.\n4. 예시 주방칼 G: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-4",
+       "slug": "sample-knife-d",
+       "name": "예시 주방칼 D",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-7",
+       "slug": "sample-knife-g",
+       "name": "예시 주방칼 G",
+       "rank": 4,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 C: 가격과 성능이 고릅니다.\n3. 예시 주방칼 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-6",
+       "slug": "sample-knife-f",
+       "name": "예시 주방칼 F",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 B: 가격과 성능이 고릅니다.\n2. 예시 주방칼 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-5",
+       "slug": "sample-knife-e",
+       "name": "예시 주방칼 E",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 C: 가격과 성능이 고릅니다.\n3. 예시 주방칼 D: 가격과 성능이 고릅니다.\n4. 예시 주방칼 G: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-4",
+       "slug": "sample-knife-d",
+       "name": "예시 주방칼 D",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-7",
+       "slug": "sample-knife-g",
+       "name": "예시 주방칼 G",
+       "rank": 4,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "cells_4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-13",
+    "cells": [
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     }
+    ]
+   },
+   "entities": [
+    {
+     "id": "sample-knife-1",
+     "slug": "sample-knife-a",
+     "name": "예시 주방칼 A"
+    },
+    {
+     "id": "sample-knife-2",
+     "slug": "sample-knife-b",
+     "name": "예시 주방칼 B"
+    },
+    {
+     "id": "sample-knife-3",
+     "slug": "sample-knife-c",
+     "name": "예시 주방칼 C"
+    },
+    {
+     "id": "sample-knife-4",
+     "slug": "sample-knife-d",
+     "name": "예시 주방칼 D"
+    },
+    {
+     "id": "sample-knife-5",
+     "slug": "sample-knife-e",
+     "name": "예시 주방칼 E"
+    },
+    {
+     "id": "sample-knife-6",
+     "slug": "sample-knife-f",
+     "name": "예시 주방칼 F"
+    },
+    {
+     "id": "sample-knife-7",
+     "slug": "sample-knife-g",
+     "name": "예시 주방칼 G"
+    }
+   ],
+   "meta": {
+    "sample": true
+   }
+  },
+  {
+   "question": {
+    "id": "sample-q-knife",
+    "slug": "home-cookware-best-kitchen-knife",
+    "text": "잘 드는 주방칼 브랜드 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": null,
+    "categories": []
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "sample/ai-1",
+     "name": "예시 AI 1",
+     "provider": "sample",
+     "weight": 0.25,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "name": "예시 AI 2",
+     "provider": "sample",
+     "weight": 0.23,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "name": "예시 AI 3",
+     "provider": "sample",
+     "weight": 0.19,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "name": "예시 AI 4",
+     "provider": "sample",
+     "weight": 0.16,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "name": "예시 AI 5",
+     "provider": "sample",
+     "weight": 0.09,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "name": "예시 AI 6",
+     "provider": "sample",
+     "weight": 0.08,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "sample/ai-1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 B: 가격과 성능이 고릅니다.\n3. 예시 주방칼 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-5",
+       "slug": "sample-knife-e",
+       "name": "예시 주방칼 E",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 B: 가격과 성능이 고릅니다.\n3. 예시 주방칼 D: 가격과 성능이 고릅니다.\n4. 예시 주방칼 G: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-4",
+       "slug": "sample-knife-d",
+       "name": "예시 주방칼 D",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-7",
+       "slug": "sample-knife-g",
+       "name": "예시 주방칼 G",
+       "rank": 4,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 C: 가격과 성능이 고릅니다.\n2. 예시 주방칼 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-6",
+       "slug": "sample-knife-f",
+       "name": "예시 주방칼 F",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 B: 가격과 성능이 고릅니다.\n3. 예시 주방칼 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-5",
+       "slug": "sample-knife-e",
+       "name": "예시 주방칼 E",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 A: 가격과 성능이 고릅니다.\n2. 예시 주방칼 B: 가격과 성능이 고릅니다.\n3. 예시 주방칼 D: 가격과 성능이 고릅니다.\n4. 예시 주방칼 G: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-1",
+       "slug": "sample-knife-a",
+       "name": "예시 주방칼 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-2",
+       "slug": "sample-knife-b",
+       "name": "예시 주방칼 B",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-4",
+       "slug": "sample-knife-d",
+       "name": "예시 주방칼 D",
+       "rank": 3,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-7",
+       "slug": "sample-knife-g",
+       "name": "예시 주방칼 G",
+       "rank": 4,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "잘 드는 주방칼 브랜드 추천해 줘에 대한 예시 답변입니다.\n1. 예시 주방칼 C: 가격과 성능이 고릅니다.\n2. 예시 주방칼 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-knife-3",
+       "slug": "sample-knife-c",
+       "name": "예시 주방칼 C",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-knife-6",
+       "slug": "sample-knife-f",
+       "name": "예시 주방칼 F",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "cells_4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-20",
+    "cells": [
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-1"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-2"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-knife-3"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-4"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-5"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-knife-6"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 4,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-knife-7"
+     }
+    ]
+   },
+   "entities": [
+    {
+     "id": "sample-knife-1",
+     "slug": "sample-knife-a",
+     "name": "예시 주방칼 A"
+    },
+    {
+     "id": "sample-knife-2",
+     "slug": "sample-knife-b",
+     "name": "예시 주방칼 B"
+    },
+    {
+     "id": "sample-knife-3",
+     "slug": "sample-knife-c",
+     "name": "예시 주방칼 C"
+    },
+    {
+     "id": "sample-knife-4",
+     "slug": "sample-knife-d",
+     "name": "예시 주방칼 D"
+    },
+    {
+     "id": "sample-knife-5",
+     "slug": "sample-knife-e",
+     "name": "예시 주방칼 E"
+    },
+    {
+     "id": "sample-knife-6",
+     "slug": "sample-knife-f",
+     "name": "예시 주방칼 F"
+    },
+    {
+     "id": "sample-knife-7",
+     "slug": "sample-knife-g",
+     "name": "예시 주방칼 G"
+    }
+   ],
+   "meta": {
+    "sample": true
+   }
+  }
+ ],
+ "history": {
+  "meta": {
+   "sample": true
+  },
+  "question": {
+   "slug": "home-cookware-best-kitchen-knife",
+   "status": "active"
+  },
+  "entities": [
+   {
+    "id": "sample-knife-1",
+    "slug": "sample-knife-a",
+    "name": "예시 주방칼 A"
+   },
+   {
+    "id": "sample-knife-2",
+    "slug": "sample-knife-b",
+    "name": "예시 주방칼 B"
+   },
+   {
+    "id": "sample-knife-3",
+    "slug": "sample-knife-c",
+    "name": "예시 주방칼 C"
+   },
+   {
+    "id": "sample-knife-4",
+    "slug": "sample-knife-d",
+    "name": "예시 주방칼 D"
+   },
+   {
+    "id": "sample-knife-5",
+    "slug": "sample-knife-e",
+    "name": "예시 주방칼 E"
+   },
+   {
+    "id": "sample-knife-6",
+    "slug": "sample-knife-f",
+    "name": "예시 주방칼 F"
+   },
+   {
+    "id": "sample-knife-7",
+    "slug": "sample-knife-g",
+    "name": "예시 주방칼 G"
+   }
+  ],
+  "points": [
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-knife-1",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 1
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-knife-2",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 2
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-knife-3",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 3
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-knife-4",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 4
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-knife-5",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 5
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-knife-6",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 6
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-knife-7",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 7
+   }
+  ]
+ }
+}

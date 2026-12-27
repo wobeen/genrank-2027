@@ -1,0 +1,16 @@
+{
+  "name": "left-hand-too",
+  "version": "0.1.0",
+  "private": true,
+  "description": "그거, 왼손도 돼요? AI가 추천한 물건을 왼손으로 쓸 수 있는지 확인하는 웹 서비스",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "sample": "node scripts/make-sample.mjs",
+    "build": "node src/build.mjs",
+    "preview": "node scripts/make-preview.mjs",
+    "serve": "node src/serve.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": { "jsdom": "^31.3.0" }
+}

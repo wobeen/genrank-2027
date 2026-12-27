@@ -1,0 +1,1829 @@
+{
+ "results": [
+  {
+   "question": {
+    "id": "sample-q-reel",
+    "slug": "sports-fishing-best-general",
+    "text": "스피닝 릴 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": null,
+    "categories": []
+   },
+   "week_start": "2026-12-06",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "sample/ai-1",
+     "name": "예시 AI 1",
+     "provider": "sample",
+     "weight": 0.25,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "name": "예시 AI 2",
+     "provider": "sample",
+     "weight": 0.23,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "name": "예시 AI 3",
+     "provider": "sample",
+     "weight": 0.19,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "name": "예시 AI 4",
+     "provider": "sample",
+     "weight": 0.16,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "name": "예시 AI 5",
+     "provider": "sample",
+     "weight": 0.09,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "name": "예시 AI 6",
+     "provider": "sample",
+     "weight": 0.08,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "sample/ai-1",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 D: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-4",
+       "slug": "sample-reel-d",
+       "name": "예시 스피닝 릴 D",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-6",
+       "slug": "sample-reel-f",
+       "name": "예시 스피닝 릴 F",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-5",
+       "slug": "sample-reel-e",
+       "name": "예시 스피닝 릴 E",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 D: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-4",
+       "slug": "sample-reel-d",
+       "name": "예시 스피닝 릴 D",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-6",
+       "slug": "sample-reel-f",
+       "name": "예시 스피닝 릴 F",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "measured_at": "2026-12-06T03:00:00Z",
+     "week_start": "2026-12-06",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-5",
+       "slug": "sample-reel-e",
+       "name": "예시 스피닝 릴 E",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "cells_4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-06",
+    "cells": [
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     }
+    ]
+   },
+   "entities": [
+    {
+     "id": "sample-reel-1",
+     "slug": "sample-reel-a",
+     "name": "예시 스피닝 릴 A"
+    },
+    {
+     "id": "sample-reel-2",
+     "slug": "sample-reel-b",
+     "name": "예시 스피닝 릴 B"
+    },
+    {
+     "id": "sample-reel-3",
+     "slug": "sample-reel-c",
+     "name": "예시 스피닝 릴 C"
+    },
+    {
+     "id": "sample-reel-4",
+     "slug": "sample-reel-d",
+     "name": "예시 스피닝 릴 D"
+    },
+    {
+     "id": "sample-reel-5",
+     "slug": "sample-reel-e",
+     "name": "예시 스피닝 릴 E"
+    },
+    {
+     "id": "sample-reel-6",
+     "slug": "sample-reel-f",
+     "name": "예시 스피닝 릴 F"
+    }
+   ],
+   "meta": {
+    "sample": true
+   }
+  },
+  {
+   "question": {
+    "id": "sample-q-reel",
+    "slug": "sports-fishing-best-general",
+    "text": "스피닝 릴 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": null,
+    "categories": []
+   },
+   "week_start": "2026-12-13",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "sample/ai-1",
+     "name": "예시 AI 1",
+     "provider": "sample",
+     "weight": 0.25,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "name": "예시 AI 2",
+     "provider": "sample",
+     "weight": 0.23,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "name": "예시 AI 3",
+     "provider": "sample",
+     "weight": 0.19,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "name": "예시 AI 4",
+     "provider": "sample",
+     "weight": 0.16,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "name": "예시 AI 5",
+     "provider": "sample",
+     "weight": 0.09,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "name": "예시 AI 6",
+     "provider": "sample",
+     "weight": 0.08,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "sample/ai-1",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-6",
+       "slug": "sample-reel-f",
+       "name": "예시 스피닝 릴 F",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-5",
+       "slug": "sample-reel-e",
+       "name": "예시 스피닝 릴 E",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 D: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-4",
+       "slug": "sample-reel-d",
+       "name": "예시 스피닝 릴 D",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-6",
+       "slug": "sample-reel-f",
+       "name": "예시 스피닝 릴 F",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-5",
+       "slug": "sample-reel-e",
+       "name": "예시 스피닝 릴 E",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "measured_at": "2026-12-13T03:00:00Z",
+     "week_start": "2026-12-13",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 D: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-4",
+       "slug": "sample-reel-d",
+       "name": "예시 스피닝 릴 D",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "cells_4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-13",
+    "cells": [
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     }
+    ]
+   },
+   "entities": [
+    {
+     "id": "sample-reel-1",
+     "slug": "sample-reel-a",
+     "name": "예시 스피닝 릴 A"
+    },
+    {
+     "id": "sample-reel-2",
+     "slug": "sample-reel-b",
+     "name": "예시 스피닝 릴 B"
+    },
+    {
+     "id": "sample-reel-3",
+     "slug": "sample-reel-c",
+     "name": "예시 스피닝 릴 C"
+    },
+    {
+     "id": "sample-reel-4",
+     "slug": "sample-reel-d",
+     "name": "예시 스피닝 릴 D"
+    },
+    {
+     "id": "sample-reel-5",
+     "slug": "sample-reel-e",
+     "name": "예시 스피닝 릴 E"
+    },
+    {
+     "id": "sample-reel-6",
+     "slug": "sample-reel-f",
+     "name": "예시 스피닝 릴 F"
+    }
+   ],
+   "meta": {
+    "sample": true
+   }
+  },
+  {
+   "question": {
+    "id": "sample-q-reel",
+    "slug": "sports-fishing-best-general",
+    "text": "스피닝 릴 추천해 줘",
+    "status": "active",
+    "replaced_by": null,
+    "region_id": null,
+    "intent": "best",
+    "topic": null,
+    "categories": []
+   },
+   "week_start": "2026-12-20",
+   "methodology_version": "sample",
+   "models": [
+    {
+     "model_id": "sample/ai-1",
+     "name": "예시 AI 1",
+     "provider": "sample",
+     "weight": 0.25,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "name": "예시 AI 2",
+     "provider": "sample",
+     "weight": 0.23,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "name": "예시 AI 3",
+     "provider": "sample",
+     "weight": 0.19,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "name": "예시 AI 4",
+     "provider": "sample",
+     "weight": 0.16,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "name": "예시 AI 5",
+     "provider": "sample",
+     "weight": 0.09,
+     "web_search": true,
+     "collection": "api"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "name": "예시 AI 6",
+     "provider": "sample",
+     "weight": 0.08,
+     "web_search": true,
+     "collection": "api"
+    }
+   ],
+   "responses": [
+    {
+     "model_id": "sample/ai-1",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-5",
+       "slug": "sample-reel-e",
+       "name": "예시 스피닝 릴 E",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-2",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 D: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-4",
+       "slug": "sample-reel-d",
+       "name": "예시 스피닝 릴 D",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-3",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-6",
+       "slug": "sample-reel-f",
+       "name": "예시 스피닝 릴 F",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-4",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 E: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-5",
+       "slug": "sample-reel-e",
+       "name": "예시 스피닝 릴 E",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-5",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 A: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 B: 가격과 성능이 고릅니다.\n3. 예시 스피닝 릴 D: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-1",
+       "slug": "sample-reel-a",
+       "name": "예시 스피닝 릴 A",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-2",
+       "slug": "sample-reel-b",
+       "name": "예시 스피닝 릴 B",
+       "rank": 2,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-4",
+       "slug": "sample-reel-d",
+       "name": "예시 스피닝 릴 D",
+       "rank": 3,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    },
+    {
+     "model_id": "sample/ai-6",
+     "measured_at": "2026-12-20T03:00:00Z",
+     "week_start": "2026-12-20",
+     "route": "batch",
+     "search_location": null,
+     "response_text": "스피닝 릴 추천해 줘에 대한 예시 답변입니다.\n1. 예시 스피닝 릴 C: 가격과 성능이 고릅니다.\n2. 예시 스피닝 릴 F: 가격과 성능이 고릅니다.\n예산과 쓰는 곳을 알려 주시면 더 좁혀 드리겠습니다.",
+     "entities": [
+      {
+       "id": "sample-reel-3",
+       "slug": "sample-reel-c",
+       "name": "예시 스피닝 릴 C",
+       "rank": 1,
+       "role": "answer"
+      },
+      {
+       "id": "sample-reel-6",
+       "slug": "sample-reel-f",
+       "name": "예시 스피닝 릴 F",
+       "rank": 2,
+       "role": "answer"
+      }
+     ],
+     "citations": [],
+     "status": "ok"
+    }
+   ],
+   "cells_4w": {
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-20",
+    "cells": [
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-1"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-2"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 1,
+      "cited": null,
+      "entity_id": "sample-reel-3"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-4"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 3,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-5"
+     },
+     {
+      "model_id": "sample/ai-1",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-2",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-3",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-4",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-5",
+      "trials": 1,
+      "mentions": 0,
+      "mean_rank": null,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     },
+     {
+      "model_id": "sample/ai-6",
+      "trials": 1,
+      "mentions": 1,
+      "mean_rank": 2,
+      "cited": null,
+      "entity_id": "sample-reel-6"
+     }
+    ]
+   },
+   "entities": [
+    {
+     "id": "sample-reel-1",
+     "slug": "sample-reel-a",
+     "name": "예시 스피닝 릴 A"
+    },
+    {
+     "id": "sample-reel-2",
+     "slug": "sample-reel-b",
+     "name": "예시 스피닝 릴 B"
+    },
+    {
+     "id": "sample-reel-3",
+     "slug": "sample-reel-c",
+     "name": "예시 스피닝 릴 C"
+    },
+    {
+     "id": "sample-reel-4",
+     "slug": "sample-reel-d",
+     "name": "예시 스피닝 릴 D"
+    },
+    {
+     "id": "sample-reel-5",
+     "slug": "sample-reel-e",
+     "name": "예시 스피닝 릴 E"
+    },
+    {
+     "id": "sample-reel-6",
+     "slug": "sample-reel-f",
+     "name": "예시 스피닝 릴 F"
+    }
+   ],
+   "meta": {
+    "sample": true
+   }
+  }
+ ],
+ "history": {
+  "meta": {
+   "sample": true
+  },
+  "question": {
+   "slug": "sports-fishing-best-general",
+   "status": "active"
+  },
+  "entities": [
+   {
+    "id": "sample-reel-1",
+    "slug": "sample-reel-a",
+    "name": "예시 스피닝 릴 A"
+   },
+   {
+    "id": "sample-reel-2",
+    "slug": "sample-reel-b",
+    "name": "예시 스피닝 릴 B"
+   },
+   {
+    "id": "sample-reel-3",
+    "slug": "sample-reel-c",
+    "name": "예시 스피닝 릴 C"
+   },
+   {
+    "id": "sample-reel-4",
+    "slug": "sample-reel-d",
+    "name": "예시 스피닝 릴 D"
+   },
+   {
+    "id": "sample-reel-5",
+    "slug": "sample-reel-e",
+    "name": "예시 스피닝 릴 E"
+   },
+   {
+    "id": "sample-reel-6",
+    "slug": "sample-reel-f",
+    "name": "예시 스피닝 릴 F"
+   }
+  ],
+  "points": [
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-reel-1",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 1
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-reel-2",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 2
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-reel-3",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 3
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-reel-4",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 4
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-reel-5",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 5
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "sample-reel-6",
+    "model_id": null,
+    "mentioned": true,
+    "rank": 6
+   }
+  ]
+ }
+}
