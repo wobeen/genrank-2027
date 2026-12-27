@@ -30,7 +30,7 @@ jobs:
           path: .cache
           key: genrank-${{ github.run_id }}
           restore-keys: genrank-
-      - run: npm run build
+      - run: npm run build && node scripts/peek.mjs
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           REPO_URL: ${{ vars.DEPLOY == 'yes' && format('{0}/{1}', github.server_url, github.repository) || '' }}
