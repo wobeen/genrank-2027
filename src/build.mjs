@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { createClient } from './genrank-client.mjs';
 import { loadLive, loadSample } from './load.mjs';
 import { THINGS } from './things.mjs';
-import { buildThing } from './answers.mjs';
+import { buildThing, leftQuote, verdict } from './answers.mjs';
 import { aboutPage, checkedPage, entityPage, entityPath, homePage, thingPage } from './pages.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -43,6 +43,14 @@ export async function build({ env = process.env, out = join(ROOT, 'dist'), log =
     for (const t of things) {
       const open = t.list.filter((e) => !e.fact).map((e) => `${e.name} (${e.slug})`);
       log(`${t.thing.name}: 왼손을 말한 답 ${t.allWeeks.left}/${t.allWeeks.total}, 손 방향 확인 전 ${open.length ? open.join(', ') : '없음'}`);
+      log(`  ${t.basis === 'rank' ? '순위' : '언급순'}: ${t.list.map((e) => `${e.place} ${e.name} [${e.hand}]`).join(' / ')}`);
+      log(`  판정: ${verdict(t).head}`);
+      for (const r of loaded.data[t.thing.slug].results) {
+        for (const x of r.responses ?? []) {
+          const quote = x.status === 'ok' && leftQuote(x.response_text);
+          if (quote) log(`  ${r.week_start} ${r.models?.find((m) => m.model_id === x.model_id)?.name ?? x.model_id}: ${quote}`);
+        }
+      }
     }
   }
   return { ctx, things, pages };
