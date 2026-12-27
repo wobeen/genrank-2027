@@ -27,7 +27,7 @@ test('예시 데이터로 만든 모든 쪽', async (t) => {
     for (const el of document.querySelectorAll('a[href], link[href], script[src]')) {
       const ref = el.getAttribute('href') ?? el.getAttribute('src');
       if (/^(https?:|#)/.test(ref)) continue;
-      const file = join(out, normalize(join(dirname(path), decodeURIComponent(ref.split('#')[0]))));
+      const file = join(out, normalize(join(dirname(path), decodeURIComponent(ref.split(/[#?]/)[0]))));
       assert.ok((await stat(file)).isFile(), `${path} -> ${ref}`);
     }
   }

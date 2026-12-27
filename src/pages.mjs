@@ -59,8 +59,8 @@ ${ctx.sample ? '<meta name="robots" content="noindex">' : `<link rel="canonical"
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14503f">
 <link rel="icon" href="${root}icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="${root}fonts/fonts.css">
-<link rel="stylesheet" href="${root}style.css">
+<link rel="stylesheet" href="${root}fonts/fonts.css?v=${ctx.version}">
+<link rel="stylesheet" href="${root}style.css?v=${ctx.version}">
 <script>try{document.documentElement.dataset.hand=localStorage.getItem('hand')||'left'}catch{}</script>
 </head>
 <body>
@@ -81,7 +81,7 @@ ${body}
   <p><a href="${root}checked.html">손 방향을 확인한 물건</a> <a href="${root}about.html">어떻게 확인하나요</a></p>
   ${ctx.sample ? '' : `<p>출처: <a href="${GENRANK}">GenRank.com</a></p>`}
 </footer>
-<script type="module" src="${root}app.js"></script>
+<script type="module" src="${root}app.js?v=${ctx.version}"></script>
 </body>
 </html>
 `;

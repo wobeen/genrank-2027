@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -24,6 +25,11 @@ export async function build({ env = process.env, out = join(ROOT, 'dist'), log =
   await mkdir(join(out, 'b'), { recursive: true });
   await cp(join(ROOT, 'public'), out, { recursive: true });
   await cp(join(ROOT, 'src/hand.mjs'), join(out, 'hand.js'));
+
+  // 고친 파일이 브라우저에 남은 옛 파일에 가리지 않게 주소에 내용에서 뽑은 값을 붙인다.
+  const assets = await Promise.all(['app.js', 'smear.js', 'hand.js', 'style.css', 'fonts/fonts.css'].map((f) => readFile(join(out, f), 'utf8')));
+  ctx.version = createHash('sha256').update(assets.join('')).digest('hex').slice(0, 8);
+  await writeFile(join(out, 'app.js'), assets[0].replace(/from '\.\/(hand|smear)\.js'/g, `from './$1.js?v=${ctx.version}'`));
 
   const pages = { 'index.html': homePage(ctx, things), 'checked.html': checkedPage(ctx, realFacts), 'about.html': aboutPage(ctx) };
   for (const t of things) {
