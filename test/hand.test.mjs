@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { guessHand } from '../src/hand.mjs';
-import { palmBox } from '../public/smear.js';
+import { createSmear, palmBox } from '../public/smear.js';
 
 const arc = (cx, cy, r, from, to, noise = 0) => Array.from({ length: 24 }, (_, i) => {
   const a = ((from + (to - from) * (i / 23)) * Math.PI) / 180;
@@ -27,4 +27,17 @@ test('손날은 왼손이면 쓴 글자 쪽, 오른손이면 빈 쪽에 온다',
   const p = { x: 200, y: 100 };
   const l = palmBox(p, 'left'); const r = palmBox(p, 'right');
   assert.ok(l.x + l.w < p.x); assert.ok(r.x > p.x);
+});
+
+test('오른손으로 쓰면 손날이 쓴 글자 위로 오지 않고, 왼손이면 온다', () => {
+  const run = (hand) => {
+    const ctx = new Proxy({ canvas: { width: 360, height: 240 } }, { get: (o, k) => o[k] ?? (() => {}), set: (o, k, v) => { o[k] = v; return true; } });
+    const s = createSmear(ctx, { width: () => 360, height: () => 240, hand: () => hand });
+    const over = [];
+    s.start({ x: 40, y: 100 });
+    for (let x = 44; x <= 240; x += 4) { s.move({ x, y: 100 }); const b = palmBox(s.palm, hand); over.push(b.x < x && b.x + b.w > 40); }
+    return over.filter(Boolean).length;
+  };
+  assert.equal(run('right'), 0);
+  assert.ok(run('left') > 20);
 });

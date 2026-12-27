@@ -58,6 +58,7 @@ ${ctx.sample ? '<meta name="robots" content="noindex">' : `<link rel="canonical"
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14503f">
+<link rel="icon" href="${root}icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${root}fonts/fonts.css">
 <link rel="stylesheet" href="${root}style.css">
 <script>try{document.documentElement.dataset.hand=localStorage.getItem('hand')||'left'}catch{}</script>
@@ -93,7 +94,7 @@ function tally(t) {
   const ok = n('version', 'both', 'switch');
   const half = n('partial');
   const open = n('unknown');
-  const main = ok ? `${t.list.length}개 중 ${ok}개는 왼손도 돼요` : half ? `${t.list.length}개 중 ${half}개는 옆 버튼만 불편해요` : `${t.list.length}개 중 왼손 되는 것을 못 찾았어요`;
+  const main = ok ? ok === t.list.length ? `${ok}개 모두 왼손도 돼요` : `${t.list.length}개 중 ${ok}개는 왼손도 돼요` : half ? `${t.list.length}개 중 ${half}개는 옆 버튼만 불편해요` : `${t.list.length}개 중 왼손 되는 것을 못 찾았어요`;
   return `${main}${open ? `. 확인 전 ${open}개` : ''}`;
 }
 
@@ -159,7 +160,7 @@ export function thingPage(ctx, t) {
 <section id="smear" class="smear" aria-labelledby="smear-title">
   <h2 id="smear-title">한 줄 써 보세요</h2>
   <p>왼쪽에서 오른쪽으로 천천히 써 보세요. 위에서 고른 손의 손날이 글자를 따라가요.</p>
-  <canvas id="smear-pad" aria-label="글씨를 써 보는 종이"></canvas>
+  <div class="paper"><canvas id="smear-pad" aria-label="글씨를 써 보는 종이"></canvas><i id="palm" hidden></i></div>
   <div class="actions"><button type="button" id="smear-clear">다시 쓰기</button><button type="button" id="smear-swap">손 바꾸기</button></div>
   <p id="smear-result" role="status"></p>
 </section>` : '';

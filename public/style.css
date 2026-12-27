@@ -126,7 +126,9 @@ main > .sheet:last-of-type { border-bottom: 0; }
 .quotes cite { display: block; margin-top: 4px; font-style: normal; font-size: .9375rem; color: var(--ink-soft); }
 .none { margin-top: 12px; }
 
-.smear canvas { display: block; width: 100%; height: 240px; margin-block: 16px 12px; background: repeating-linear-gradient(var(--paper) 0 59px, var(--rule) 59px 60px); touch-action: none; cursor: crosshair; }
+.paper { position: relative; overflow: hidden; margin-block: 16px 12px; }
+.paper i { position: absolute; border: 2px dashed var(--cut); border-radius: 50%; pointer-events: none; }
+.smear canvas { display: block; width: 100%; height: 240px; background: repeating-linear-gradient(var(--paper) 0 59px, var(--rule) 59px 60px); touch-action: none; cursor: crosshair; }
 .next .ask { margin-top: 14px; font-size: 1.1875rem; line-height: 1.55; padding: 16px 0; border-block: 1.5px solid var(--print); }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 [data-hand=right] .actions { justify-content: flex-end; }

@@ -1,5 +1,5 @@
 import { guessHand } from './hand.js';
-import { createSmear } from './smear.js';
+import { createSmear, palmBox } from './smear.js';
 
 const root = document.documentElement;
 const $ = (s) => document.querySelector(s);
@@ -68,11 +68,18 @@ export function initPage() {
     if (ctx) {
       const smear = createSmear(ctx, { width: () => paper.clientWidth, height: () => paper.clientHeight, hand: () => root.dataset.hand });
       smear.clear();
+      const palm = $('#palm');
+      const follow = (p) => {
+        const box = palmBox(p, root.dataset.hand);
+        Object.assign(palm.style, { left: `${box.x}px`, top: `${box.y}px`, width: `${box.w}px`, height: `${box.h}px` });
+        palm.hidden = false;
+      };
       onDraw(paper, {
-        start: smear.start,
-        move: smear.move,
+        start(p) { smear.start(p); follow(smear.palm); },
+        move(p) { smear.move(p); if (smear.palm) follow(smear.palm); },
         end() {
           smear.end();
+          palm.hidden = true;
           say.textContent = root.dataset.hand === 'left'
             ? '손날이 방금 쓴 글자 위로 지나갔어요. 손을 바꿔 다시 써 보세요.'
             : '손날이 빈 종이 위에 있어서 번지지 않아요. 왼손으로 바꿔 보세요.';
